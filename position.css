@@ -1,0 +1,40 @@
+#item1 {
+    /* position: absolute; */
+    left: 50%;
+    top: 20px;
+}
+
+#item2 {
+    position: absolute;
+    left: 50px;
+    top: 60px;
+}
+
+#item3 {
+    position: absolute;
+    left: 90px;
+    top: 120px;
+}
+/* position fixed example: */
+
+#fixed {
+    width: 100%;
+    background-color: lightblue;
+    padding: 20px;
+    /* margin: 20px 20px 20px 20px; */
+    color: #fff;
+    text-align: center;
+    /* position: fixed; */
+}
+
+h1 {
+    width: 100%;
+    background-color: lightgrey;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+}
+
+section {
+    margin-top: 160px;
+}
